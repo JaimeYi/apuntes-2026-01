@@ -1,1 +1,1 @@
-Se verán algoritmos para resolver ecuaciones lineales, diferenciales, integrales, etc. Se estudiará la taza de error, tiempo de ejecución ($O(f(n))$) y el espacio que utilizan estos algoritmos.
+Se verán algoritmos para resolver ecuaciones lineales, diferenciales, integrales, etc. Se estudiará la tasa de error, tiempo de ejecución ($O(f(n))$) y el espacio que utilizan estos algoritmos.
